@@ -948,7 +948,7 @@ header img {
 .project-grid {
   width: 100%;
   display: grid;
-  grid-template-columns: 300px;
+  grid-template-columns: repeat(auto-fit, 300px);
   justify-content: center;
   gap: 30px;
 }
@@ -956,6 +956,8 @@ header img {
 .project-card {
   width: 300px;
   height: auto;
+  display: flex;
+  flex-direction: column;
   background: linear-gradient(145deg, #252525, #111111);
   border: 1px solid #078ecc5d;
   border-radius: 20px;
@@ -978,11 +980,15 @@ header img {
   text-align: left;
   color: #ccc;
 }
+.project-card h2 {
+  margin: 10px 10px 0;
+  font-size: 1.125rem;
+}
 .project-imge {
   display: flex;
   justify-content: center;
   margin-top: 10px;
-  width: fit-content;
+  width: 100%;
 }
 .project-imge img {
   width: 90%;
@@ -994,8 +1000,8 @@ header img {
   display: flex;
   flex-direction: row;
   justify-content: space-between;
-  margin: 32px 10px 10px;
-  padding-top: 30px;
+  margin: auto 10px 10px;
+  padding-top: 22px;
 
   .btn {
     display: flex;

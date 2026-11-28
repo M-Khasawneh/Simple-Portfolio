@@ -30,7 +30,11 @@
   ></script>
   -->
 
-    <title>Protfolio</title>
+    <meta
+      name="description"
+      content="Mohammad Khasawneh's full-stack development portfolio, featuring STMS, Triplus, and web development projects."
+    />
+    <title>Mohammad Khasawneh | Full-Stack Developer</title>
   </head>
 
   <body>
@@ -154,14 +158,13 @@
       <div class="experience-grid">
         <div class="innerExperience">
           <div class="nameOfExperience">
-            <p>Full-Stack Development Traine</p>
-            <p>Coders — 2026 · Present</p>
+            <p>Full-Stack Development Trainee</p>
+            <p>Coders · 2 months</p>
           </div>
           <div class="experienceDetalis">
             <p>
-              Currently enrolled in a Full-Stack Development training program,
-              focusing on building web applications and developing practical
-              skills across frontend and backend development.
+              Completed two months of training in C#, .NET, ASP.NET MVC,
+              Entity Framework, and SQL.
             </p>
           </div>
         </div>
@@ -391,12 +394,47 @@
       <div class="project-grid">
         <div class="project-card">
           <div class="project-imge">
+            <img
+              src="https://raw.githubusercontent.com/M-Khasawneh/STMS/main/docs/images/screenshots/public-home.png"
+              alt="STMS public homepage"
+              loading="lazy"
+            />
+          </div>
+          <h2>STMS</h2>
+          <p>
+            An ASP.NET Core MVC procurement platform for purchase requests,
+            tenders, supplier bids, and award decisions.
+          </p>
+          <div class="project-buttons">
+            <a href="https://github.com/M-Khasawneh/STMS" class="btn">Repository</a>
+            <a href="https://stms-khasawneh.runasp.net/" class="btn">Demo</a>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-imge">
+            <img
+              src="https://raw.githubusercontent.com/M-Khasawneh/Graduation-Project/main/public/github-images/welcome.png"
+              alt="Triplus welcome screen"
+              loading="lazy"
+            />
+          </div>
+          <h2>Triplus</h2>
+          <p>
+            A Laravel and React tourism booking platform for travelers, tourism
+            companies, and administrators.
+          </p>
+          <div class="project-buttons">
+            <a href="https://github.com/M-Khasawneh/Graduation-Project" class="btn">Repository</a>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-imge">
             <img src="images/project-imge.png" alt="" />
           </div>
+          <h2>Personal Portfolio</h2>
           <p>
-            A responsive personal portfolio website designed to showcase my
-            skills, experience, services, and projects through a clean and
-            modern interface..
+            A responsive personal website showcasing my skills, experience,
+            and projects.
           </p>
           <div class="project-buttons">
             <a
@@ -405,7 +443,7 @@
               >Repository</a
             >
             <a
-              href="https://m-khasawneh.github.io/Semple-Portfolio/"
+              href="https://m-khasawneh.github.io/Simple-Portfolio/"
               class="btn"
               >Demo</a
             >
@@ -424,21 +462,26 @@
           </div>
           <div>
             <p>Email</p>
-            <span> <a href="mailto:">m.khasawneh.a@gmail.com</a></span>
+            <span><a href="mailto:m.khasawneh.a@gmail.com">m.khasawneh.a@gmail.com</a></span>
           </div>
           <div>
             <p>Telephone</p>
-            <span><a href="tel:">+962 790 045 924 </a></span>
+            <span><a href="tel:+962790045924">+962 790 045 924</a></span>
           </div>
         </div>
         <!--================= FORM CONTACT===================== -->
         <div class="form-contact">
           <h2>Send Me A Message</h2>
-          <form action="./submitionEmail.html" target="_blank">
-            <input required placeholder="Name *" type="text" />
-            <input required placeholder="Email *" type="email" />
-            <textarea required placeholder="Message *"></textarea>
-            <button type="submit">Send Message</button>
+          <form
+            id="contact-form"
+            action="mailto:m.khasawneh.a@gmail.com"
+            method="post"
+            enctype="text/plain"
+          >
+            <input required name="name" placeholder="Name *" aria-label="Name" type="text" />
+            <input required name="email" placeholder="Email *" aria-label="Email" type="email" />
+            <textarea required name="message" placeholder="Message *" aria-label="Message"></textarea>
+            <button type="submit">Open Email Draft</button>
           </form>
         </div>
       </div>
