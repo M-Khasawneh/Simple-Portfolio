@@ -13,7 +13,7 @@ npm ci
 npm run build
 ```
 
-Open `index.html` in a browser. React source and visual assets live in `src/`. The build produces the root `index.html` that GitHub Pages serves from `main`. Commit the rebuilt file with source updates. The downloadable résumé is stored at `CV/CV.pdf`.
+Open `index.html` in a browser. React source and visual assets live in `src/`. The build produces the root `index.html` that GitHub Pages serves from `main`. Commit the rebuilt file with source updates. The downloadable resume is stored at `CV/CV.pdf`.
 
 The contact form opens a draft in the visitor’s email application.
 

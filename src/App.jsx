@@ -55,7 +55,7 @@ function PageHeader({ resume }) {
         <nav aria-label="Main navigation">
           {sections.map(([label, href]) => <a key={href} href={href}>{label}</a>)}
         </nav>
-        <a id="CV" className="resume-link" href={resume} download="Mohammad_Khasawneh_CV.pdf">Résumé <ArrowDownToLine size={15} aria-hidden="true" /></a>
+        <a id="CV" className="resume-link" href={resume} download="Mohammad_Khasawneh_CV.pdf">Resume <ArrowDownToLine size={15} aria-hidden="true" /></a>
       </div>
     </header>
   );

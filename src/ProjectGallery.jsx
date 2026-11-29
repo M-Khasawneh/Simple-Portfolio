@@ -46,8 +46,9 @@ const projects = [
   {
     id: 'mirhal',
     title: 'Mirhal',
-    type: 'In development',
-    summary: 'A car rental marketplace for comparing and reserving vehicles.',
+    type: 'Car rental marketplace',
+    status: 'In development',
+    summary: 'Compare rental prices and reserve vehicles in one place.',
     technologies: ['ASP.NET Core MVC', 'EF Core', 'SQL Server'],
     description: 'A car rental marketplace currently in development, with dedicated workflows for customers, rental companies, and administrators.',
     details: [
@@ -58,6 +59,10 @@ const projects = [
     links: [],
   },
 ];
+
+function ProjectStatus({ status }) {
+  return status ? <p className="gallery-status">{status}</p> : null;
+}
 
 function ProjectArt({ project, assets }) {
   return (
@@ -73,6 +78,7 @@ function ProjectArt({ project, assets }) {
           <span lang="ar" dir="rtl">مرحال</span>
         </div>
       )}
+      <ProjectStatus status={project.status} />
     </div>
   );
 }
@@ -273,6 +279,7 @@ export default function ProjectGallery({ assets }) {
             <button type="button" className="gallery-close" aria-label="Close project details" onClick={() => dialog.current.close()}>×</button>
             <p className="gallery-type">{selectedProject.type}</p>
             <h2 id="gallery-dialog-title">{selectedProject.title}</h2>
+            <ProjectStatus status={selectedProject.status} />
             <p className="gallery-summary">{selectedProject.description}</p>
             {selectedProject.detailImage && <img className="gallery-dialog-image" src={assets[selectedProject.detailImage]} alt={selectedProject.detailImageAlt} />}
             <ul className="gallery-dialog-list">
